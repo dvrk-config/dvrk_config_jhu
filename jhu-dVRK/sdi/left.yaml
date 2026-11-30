@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 # ROS 2 CameraInfo configuration
 calibration_date: "2026-10-27T02:17:21Z"
 image_width: 1920

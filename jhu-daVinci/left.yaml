@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 # ROS 2 CameraInfo configuration
 image_width: 1920
 image_height: 1080

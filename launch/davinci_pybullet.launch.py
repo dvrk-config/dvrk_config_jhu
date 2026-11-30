@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Run the jhu-daVinci console with the pybullet patient cart."""
 
 from dvrk_simulator_base.launch import jhu_launch

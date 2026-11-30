@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (c) 2023 Johns Hopkins University -->
 <Config Version="2">
    <Robot Name="MTMR" NumOfActuator="8" NumOfJoint="8" SN="22403">
       <Actuator ActuatorID="0" AxisID="0" BoardID="2" Type="Revolute">

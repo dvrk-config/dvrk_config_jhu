@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 scene:
   name: ECM_PSM1_PSM2_PSM3
   frames:

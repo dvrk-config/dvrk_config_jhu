@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2023-2026 Johns Hopkins University
+
 cmake_minimum_required (VERSION 3.16)
 project (dvrk_config_jhu VERSION 2.5.0)
 
@@ -18,3 +21,5 @@ install (
   DIRECTORY launch/
   DESTINATION share/${PROJECT_NAME}/launch
   )
+
+install(FILES LICENSE DESTINATION share/${PROJECT_NAME})

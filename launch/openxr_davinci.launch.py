@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Run the OpenXR console with the real JHU daVinci patient cart."""
 
 from pathlib import Path

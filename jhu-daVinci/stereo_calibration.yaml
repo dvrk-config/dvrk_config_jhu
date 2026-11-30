@@ -1,5 +1,7 @@
 %YAML:1.0
 ---
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
 type: "dvrk_calibration:stereo@1.0.0"
 distortion_model: plumb_bob
 image_width: 1920

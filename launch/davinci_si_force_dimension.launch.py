@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+
 """Run the Si cart with two Omega.7 masters, PCsensor pedals, and SDI video."""
 
 from pathlib import Path
