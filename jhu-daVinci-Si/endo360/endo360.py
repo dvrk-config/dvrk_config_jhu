@@ -67,9 +67,9 @@ class example_application:
                                                   # applied after
                                                   # coupling matrix
         
-        self.range = 195.0 #  physical disk range for full cycle when instrument straight
+        self.range = 200.0 #  physical disk range for full cycle when instrument straight
         self.rest = 13.0   # see above
-        self.center = 0.0
+        self.center = -5.0
         self.grab = self.stapler_endo_ratio * ((self.center - self.range / 2.0) * math.pi / 180.0)
         self.start = self.grab + self.stapler_endo_ratio * (self.rest * math.pi / 180.0)
         self.end = self.stapler_endo_ratio * ((self.center + self.range / 2.0) * math.pi / 180.0)

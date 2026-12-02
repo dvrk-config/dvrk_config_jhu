@@ -38,9 +38,9 @@
     }
     ,
     "jaw" : {
-        "qmin":  -0.628319,        //  36 degrees ~ not a real angle, based on new coupling 0.37074
+        "qmin":  -0.65, // -0.628319,        //  36 degrees ~ not a real angle, based on new coupling 0.37074
         "qmax":   0.628319,
-        "ftmax": 0.1
+        "ftmax": 0.0000001
     }
     ,
     // rotation to match ISI convention (for read-only research API on commercial da Vinci)

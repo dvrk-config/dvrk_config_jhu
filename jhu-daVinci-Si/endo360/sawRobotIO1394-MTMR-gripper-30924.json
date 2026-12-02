@@ -1,0 +1,74 @@
+{
+    "$id" : "saw-robot-io.schema.json",
+    "$version" : "6",
+    "robots" : 
+    [
+        {
+            "actuators" : 
+            [
+                {
+                    "actuator_id" : 0,
+                    "axis_id" : 7,
+                    "board_id" : 2,
+                    "drive" : 
+                    {
+                        "bits_to_current" : 
+                        {
+                            "offset" : 6.226395587383359,
+                            "scale" : -0.00019073500000000001
+                        },
+                        "current_to_bits" : 
+                        {
+                            "offset" : 32777.86705134681,
+                            "scale" : -5242.8800000000001
+                        },
+                        "effort_to_current" : 
+                        {
+                            "scale" : 0.3600544114
+                        },
+                        "maximum_current" : 0
+                    },
+                    "encoder" : 
+                    {
+                        "bits_to_position" : 
+                        {
+                            "scale" : 6.2831853071795862
+                        },
+                        "position_limits_soft" : 
+                        {
+                            "lower" : 0,
+                            "upper" : 0
+                        },
+                        "velocity_source" : "SOFTWARE"
+                    },
+                    "joint_type" : "REVOLUTE",
+                    "potentiometer" : 
+                    {
+                        "bits_to_voltage" : 
+                        {
+                            "offset" : 0,
+                            "scale" : 6.866455078125e-05
+                        },
+                        "voltage_to_position" : 
+                        {
+                            "offset" : 5.1554008596354883,
+                            "scale" : -1.573232898132183
+                        }
+                    }
+                }
+            ],
+            "brakes" : [],
+            "hardware_version" : "DQLA",
+            "name" : "MTMR_gripper",
+            "number_of_actuators" : 1,
+            "number_of_brakes" : 0,
+            "potentiometers" : 
+            {
+                "potentiometers_type" : "ANALOG",
+                "tolerances" : null
+            },
+            "serial_number" : "30924",
+            "type" : "io-only"
+        }
+    ]
+}
