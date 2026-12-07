@@ -1,0 +1,16 @@
+{
+  "type": "dvrk_data:stereo_alignment@1.0.0",
+  "name": "dvrk_display",
+  "camera": {
+    "size": "auto",
+    "alignment": {
+      "horizontal_shift_px": -57,
+      "vertical_shift_px": -3
+    },
+    "crop": {
+      "width": 1862,
+      "height": 1076
+    }
+  },
+  "preserve_size": true
+}
