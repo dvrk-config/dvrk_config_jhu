@@ -1,8 +1,6 @@
 {
-  "name": "OpenXR",
-  "gst_input": "@dvrk:stereo_display:openxr-overlay ! videoscale ! videoconvert",
-  "eye_size": {
-    "width": 1280,
-    "height": 720
+  "video": {
+    "type": "side-by-side",
+    "gst_input": "@dvrk:stereo_display:openxr-overlay ! videoscale ! videoconvert"
   }
 }

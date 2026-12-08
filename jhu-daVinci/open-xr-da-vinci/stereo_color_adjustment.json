@@ -1,0 +1,15 @@
+{
+  "type": "dvrk_data:stereo_color_adjustment@1.0.0",
+  "left": {
+    "brightness": 0.007495781811341522,
+    "contrast": 0.9384527495611289,
+    "saturation": 1.0,
+    "hue": 0.0
+  },
+  "right": {
+    "brightness": -0.008547992707132565,
+    "contrast": 1.0701868679127648,
+    "saturation": 1.0,
+    "hue": 0.0
+  }
+}

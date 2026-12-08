@@ -1,0 +1,10 @@
+{
+  "type": "dvrk_console:stereo_display@1.0.0",
+  "name": "dvrk_display",
+  "dvrk_console_namespace": "console",
+  "sinks": ["separate"],
+  "eye_size": "auto",
+  "preserve_size": true,
+  "widget_horizontal_disparity_px": 120,
+  "display_horizontal_shift_px": 0
+}

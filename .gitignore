@@ -5,3 +5,9 @@ cisstLog.txt
 CMakeLists.txt.user
 *-new
 *-backup-*
+
+__pycache__/
+*.pyc
+
+# Raw image archives saved by the stereo calibrator.
+stereo_calibration_20*/

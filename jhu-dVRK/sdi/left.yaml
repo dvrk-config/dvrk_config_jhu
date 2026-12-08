@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+# ROS 2 CameraInfo configuration
+calibration_date: "2026-10-27T02:17:21Z"
+image_width: 1920
+image_height: 1080
+camera_name: left
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1806.485, 0, 996.17233, 0, 1818.0478, 607.20211, 0, 0, 1]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.31893329, 0.38405607, -0.00091364758, -0.011346425, 0.65268968]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [0.99853741, -0.029455059, 0.045337014, 0.02964717, 0.99955405, -0.0035706997, -0.045211621, 0.0049095914, 0.99896537]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1981.4706, 0, 798.98451, 0, 0, 1981.4706, 618.00266, 0, 0, 0, 1, 0]

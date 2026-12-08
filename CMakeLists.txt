@@ -12,6 +12,14 @@ endif ()
 install (
   DIRECTORY jhu-dVRK jhu-daVinci jhu-dVRK-Si jhu-daVinci-Si
   DESTINATION share
+  PATTERN "launch" EXCLUDE
+  PATTERN "*.launch.py" EXCLUDE
+  PATTERN "*.pyc" EXCLUDE
+  )
+
+install (
+  DIRECTORY launch/
+  DESTINATION share/${PROJECT_NAME}/launch
   )
 
 install(FILES LICENSE DESTINATION share/${PROJECT_NAME})

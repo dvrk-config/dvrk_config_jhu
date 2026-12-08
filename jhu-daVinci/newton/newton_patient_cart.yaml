@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Johns Hopkins University
+command_queue_capacity: 32
+grasp:
+  max_grasps_per_object: 0
+  close_threshold_rad: 0.04
+  release_threshold_rad: 0.08
+  break_distance_m: 0.01
+  break_orientation_rad: 0.523599
+  contact_region_radius_m: 0.005
+device: cuda:0
+generated_root: null
+headless: true
+rigid_gap_m: 0.005
+scene: null
+simulation_rate_hz: 120.0
+state_publish_rate_hz: 100.0
