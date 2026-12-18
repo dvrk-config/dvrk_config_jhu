@@ -6,7 +6,7 @@
     [
         {
             "name": "IO1",
-            "port": "fw" // fw, udpfw or udp
+            "port": "udpfw" // fw, udpfw or udp
         }
     ]
     ,
