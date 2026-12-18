@@ -6,7 +6,7 @@
     [
         {
             "name": "IO1",
-            "port": "fw", // fw, udpfw or udp,
+            "port": "udpfw", // fw, udpfw or udp,
 	    "configuration_files": ["sawRobotIO1394-PSM2-contact-sensor.json"]
         }
     ]
